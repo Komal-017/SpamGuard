@@ -1,122 +1,57 @@
-# 📩 Spam Detection System using Machine Learning
+# 🛡️ SpamGuard
+## Machine Learning Based Spam Detection System
 
 
-## 📌 Project Overview
+## 📌 Overview
 
-Spam Detection System is a Machine Learning based application that classifies SMS messages into:
+SpamGuard is an NLP-based machine learning application that detects whether a message is:
 
+- 🚨 Spam Message
 - ✅ Ham (Normal Message)
-- 🚨 Spam (Unwanted Message)
 
-The system uses Natural Language Processing techniques and Machine Learning algorithms to detect spam messages automatically.
+The system automatically analyzes text messages using Natural Language Processing and Machine Learning techniques.
 
-
----
 
 ## 🎯 Objective
 
-To build an intelligent spam classifier that can help users identify suspicious messages and reduce spam communication.
+To develop an intelligent spam filtering system that helps users identify unwanted and suspicious messages automatically.
 
 
----
+## ✨ Features
+
+✅ SMS Spam Classification  
+✅ NLP Text Preprocessing  
+✅ TF-IDF Feature Extraction  
+✅ Machine Learning Prediction  
+✅ Confidence Score  
+✅ Prediction History  
+✅ Analytics Dashboard  
+✅ PDF Report Generation  
+✅ Streamlit Web Interface  
+
 
 ## 🛠️ Technologies Used
 
-### Programming Language
-- Python
-
-### Machine Learning
-- Scikit-learn
-
-### NLP Techniques
-- Text Cleaning
-- Stopword Removal
-- Stemming
-- TF-IDF Vectorization
-
-### Model
-- Support Vector Machine (SVM)
+| Category | Tools |
+|-|-|
+| Language | Python |
+| ML Library | Scikit-learn |
+| NLP | NLTK |
+| Visualization | Matplotlib |
+| Deployment | Streamlit |
 
 
-### Deployment
-- Streamlit
+## 🔄 Workflow
 
 
----
+## 🤖 Machine Learning Models
 
-## 📂 Dataset
+Models tested:
 
-Dataset:
-SMS Spam Collection Dataset
-
-Features:
-
-| Column | Description |
-|---|---|
-| label | Spam/Ham category |
-| message | SMS text |
+- Multinomial Naive Bayes
+- Logistic Regression
+- Random Forest
+- Support Vector Machine
 
 
----
-
-## 🔄 Project Workflow
-
-
-
-
----
-
-## 🤖 Machine Learning Models Tested
-
-| Model | Performance |
-|---|---|
-| Multinomial Naive Bayes | Evaluated |
-| Logistic Regression | Evaluated |
-| Random Forest | Evaluated |
-| SVM | Selected |
-
-
----
-
-## ⭐ Features
-
-✔ Spam/Ham Prediction  
-✔ Confidence Score  
-✔ Prediction History  
-✔ Analytics Dashboard  
-✔ PDF Report Generation  
-✔ User Friendly Interface  
-
-
----
-
-## 🚀 How to Run
-
-
-Install dependencies:
-
-
-
----
-
-## 📸 Application Preview
-
-(Add screenshots here)
-
-
----
-
-## 👩‍💻 Author
-
-Komal
-
-B.Tech Computer Science Engineering
-
-
----
-
-## Future Improvements
-
-- Deep Learning based spam detection
-- Real-time SMS integration
-- Multi-language spam detection
+Final Model:
